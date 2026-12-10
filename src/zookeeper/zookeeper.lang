@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Apache ZooKeeper TOS 7 Docker application.
+# File name MUST be: zookeeper.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper 是运行在您的 TerraMaster NAS 单个容器中的分布式应用协调服务（配置、命名与同步），基于官方 zookeeper Docker Hub 容器镜像打包（Apache-2.0）。这是独立的单节点部署，没有冗余；数据保存在应用数据文件夹中，无需外部数据库。它没有网页界面：应用程序通过 ZooKeeper 客户端库连接。未启用身份验证且协议未加密，因此任何能访问该端口的人都可以读取、写入和删除数据：请仅在可信局域网中使用，切勿暴露到互联网。它是 Java 应用程序（堆上限为 512 MB）。首次下载约 122 MB。"
+
+[zh-hk]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper 是運行在您的 TerraMaster NAS 單個容器中的分散式應用程式協調服務（設定、命名與同步），基於官方 zookeeper Docker Hub 容器映像打包（Apache-2.0）。這是獨立的單節點部署，沒有冗餘；資料保存在應用程式資料夾中，無需外部資料庫。它沒有網頁介面：應用程式透過 ZooKeeper 用戶端程式庫連接。未啟用身分驗證且協定未加密，因此任何能存取該連接埠的人都可以讀取、寫入和刪除資料：請僅在可信區域網路中使用，切勿暴露到網際網路。它是 Java 應用程式（堆積上限為 512 MB）。首次下載約 122 MB。"
+
+[en-us]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper is a coordination service for distributed applications (configuration, naming and synchronization) in a single container on your TerraMaster NAS, packaged from the official zookeeper Docker Hub container image (Apache-2.0). This is a standalone single-node deployment with no redundancy; data is stored in the app data folder and no external database is needed. There is no web interface: applications connect with a ZooKeeper client library. Authentication is not enabled and the protocol is unencrypted, so anyone who can reach the port can read, write and delete data: use it only on a trusted LAN and never expose it to the internet. It is a Java application (heap capped at 512 MB). First download about 122 MB."
+
+[ko-kr]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper는 TerraMaster NAS의 단일 컨테이너에서 실행되는 분산 애플리케이션 조정 서비스(구성, 이름 지정, 동기화)로, 공식 zookeeper Docker Hub 컨테이너 이미지(Apache-2.0)로 패키징되었습니다. 이중화가 없는 독립형 단일 노드 배포이며, 데이터는 앱 데이터 폴더에 저장되고 외부 데이터베이스가 필요 없습니다. 웹 인터페이스는 없으며 애플리케이션은 ZooKeeper 클라이언트 라이브러리로 연결합니다. 인증이 활성화되어 있지 않고 프로토콜이 암호화되지 않아 포트에 접근할 수 있는 누구나 데이터를 읽고, 쓰고, 삭제할 수 있습니다. 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. Java 애플리케이션입니다(힙 상한 512 MB). 첫 다운로드 약 122 MB."
+
+[ja-jp]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper は、TerraMaster NAS 上の単一コンテナで動作する分散アプリケーション向け調整サービス（構成、名前付け、同期）で、公式 zookeeper Docker Hub コンテナイメージ（Apache-2.0）からパッケージ化されています。冗長性のないスタンドアロンの単一ノード構成で、データはアプリデータフォルダに保存され、外部データベースは不要です。Web インターフェースはなく、アプリケーションは ZooKeeper クライアントライブラリで接続します。認証は有効化されておらずプロトコルは暗号化されていないため、ポートに到達できる誰もがデータの読み取り・書き込み・削除を行えます。信頼できる LAN でのみ使用し、インターネットには決して公開しないでください。Java アプリケーションです（ヒープ上限 512 MB）。初回ダウンロード約 122 MB。"
+
+[de-de]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper ist ein Koordinationsdienst für verteilte Anwendungen (Konfiguration, Namensgebung und Synchronisation) in einem einzigen Container auf Ihrem TerraMaster NAS, paketiert aus dem offiziellen zookeeper Docker-Hub-Container-Image (Apache-2.0). Dies ist eine eigenständige Einzelknoten-Bereitstellung ohne Redundanz; die Daten liegen im App-Datenordner und es ist keine externe Datenbank nötig. Es gibt keine Weboberfläche: Anwendungen verbinden sich mit einer ZooKeeper-Clientbibliothek. Die Authentifizierung ist nicht aktiviert und das Protokoll unverschlüsselt, sodass jeder, der den Port erreicht, Daten lesen, schreiben und löschen kann: nur in einem vertrauenswürdigen LAN verwenden und niemals ins Internet exponieren. Es ist eine Java-Anwendung (Heap auf 512 MB begrenzt). Erster Download ca. 122 MB."
+
+[fr-fr]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper est un service de coordination pour applications distribuées (configuration, nommage et synchronisation) dans un seul conteneur sur votre NAS TerraMaster, empaqueté à partir de l'image de conteneur officielle zookeeper de Docker Hub (Apache-2.0). Il s'agit d'un déploiement autonome à nœud unique, sans redondance ; les données sont stockées dans le dossier de données de l'application et aucune base externe n'est requise. Il n'y a pas d'interface web : les applications se connectent avec une bibliothèque cliente ZooKeeper. L'authentification n'est pas activée et le protocole n'est pas chiffré, donc toute personne pouvant atteindre le port peut lire, écrire et supprimer des données : à utiliser uniquement sur un LAN de confiance et ne jamais l'exposer à internet. C'est une application Java (tas plafonné à 512 Mo). Premier téléchargement environ 122 Mo."
+
+[it-it]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper è un servizio di coordinamento per applicazioni distribuite (configurazione, denominazione e sincronizzazione) in un singolo container sul tuo NAS TerraMaster, pacchettizzato dall'immagine container ufficiale zookeeper di Docker Hub (Apache-2.0). È una distribuzione autonoma a nodo singolo senza ridondanza; i dati sono salvati nella cartella dati dell'app e non serve un database esterno. Non c'è interfaccia web: le applicazioni si collegano con una libreria client ZooKeeper. L'autenticazione non è abilitata e il protocollo non è cifrato, quindi chiunque possa raggiungere la porta può leggere, scrivere e cancellare dati: usalo solo su una LAN fidata e non esporlo mai a internet. È un'applicazione Java (heap limitato a 512 MB). Primo download circa 122 MB."
+
+[es-es]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper es un servicio de coordinación para aplicaciones distribuidas (configuración, nombres y sincronización) en un único contenedor en su NAS TerraMaster, empaquetado desde la imagen de contenedor oficial zookeeper de Docker Hub (Apache-2.0). Es una instalación autónoma de un solo nodo, sin redundancia; los datos se guardan en la carpeta de datos de la aplicación y no se necesita una base de datos externa. No hay interfaz web: las aplicaciones se conectan con una biblioteca cliente de ZooKeeper. La autenticación no está habilitada y el protocolo no está cifrado, así que cualquiera que alcance el puerto puede leer, escribir y borrar datos: úselo solo en una LAN de confianza y nunca lo exponga a internet. Es una aplicación Java (montón limitado a 512 MB). Primera descarga de unos 122 MB."
+
+[hu-hu]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Az Apache ZooKeeper elosztott alkalmazások koordinációs szolgáltatása (konfiguráció, elnevezés és szinkronizálás) egyetlen konténerben a TerraMaster NAS-án, a hivatalos zookeeper Docker Hub konténerképből csomagolva (Apache-2.0). Ez önálló, egypontos telepítés redundancia nélkül; az adatok az alkalmazás adatkönyvtárában tárolódnak, külső adatbázis nem szükséges. Nincs webes felület: az alkalmazások ZooKeeper klienskönyvtárral csatlakoznak. A hitelesítés nincs engedélyezve és a protokoll titkosítatlan, így aki eléri a portot, adatokat olvashat, írhat és törölhet: csak megbízható LAN-on használja, és soha ne tegye ki az internetnek. Java alkalmazás (a heap 512 MB-ra korlátozva). Első letöltés kb. 122 MB."
+
+[pl-pl]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper to usługa koordynacji dla aplikacji rozproszonych (konfiguracja, nazewnictwo i synchronizacja) w jednym kontenerze na Twoim NAS TerraMaster, spakowana z oficjalnego obrazu kontenera zookeeper z Docker Hub (Apache-2.0). Jest to samodzielne wdrożenie jednowęzłowe bez redundancji; dane są przechowywane w folderze danych aplikacji i nie jest potrzebna zewnętrzna baza danych. Nie ma interfejsu webowego: aplikacje łączą się za pomocą biblioteki klienta ZooKeeper. Uwierzytelnianie nie jest włączone, a protokół nie jest szyfrowany, więc każdy, kto może dotrzeć do portu, może odczytywać, zapisywać i usuwać dane: używaj tylko w zaufanej sieci LAN i nigdy nie wystawiaj go do internetu. To aplikacja Java (sterta ograniczona do 512 MB). Pierwsze pobranie około 122 MB."
+
+[tr-tr]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper, TerraMaster NAS'ınızdaki tek bir kapsayıcıda çalışan, dağıtık uygulamalar için bir koordinasyon hizmetidir (yapılandırma, adlandırma ve senkronizasyon); resmi zookeeper Docker Hub kapsayıcı görüntüsünden paketlenmiştir (Apache-2.0). Yedekliliği olmayan bağımsız tek düğümlü bir kurulumdur; veriler uygulama veri klasöründe saklanır ve harici bir veritabanı gerekmez. Web arayüzü yoktur: uygulamalar bir ZooKeeper istemci kitaplığıyla bağlanır. Kimlik doğrulama etkin değildir ve protokol şifresizdir, bu nedenle porta erişebilen herkes veri okuyabilir, yazabilir ve silebilir: yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın. Bir Java uygulamasıdır (yığın 512 MB ile sınırlı). İlk indirme yaklaşık 122 MB."
+
+[ru-ru]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper — это служба координации для распределённых приложений (конфигурация, именование и синхронизация) в одном контейнере на вашем TerraMaster NAS, упакованная из официального образа контейнера zookeeper с Docker Hub (Apache-2.0). Это автономное одноузловое развёртывание без избыточности; данные хранятся в папке данных приложения, внешняя база данных не нужна. Веб-интерфейса нет: приложения подключаются с помощью клиентской библиотеки ZooKeeper. Аутентификация не включена, а протокол не зашифрован, поэтому любой, кто может достичь порта, может читать, записывать и удалять данные: используйте только в доверенной локальной сети и никогда не открывайте доступ из интернета. Это Java-приложение (куча ограничена 512 МБ). Первая загрузка около 122 МБ."
+
+[pt-pt]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "O Apache ZooKeeper é um serviço de coordenação para aplicações distribuídas (configuração, nomenclatura e sincronização) num único contentor no seu NAS TerraMaster, empacotado a partir da imagem de contentor oficial zookeeper do Docker Hub (Apache-2.0). É uma instalação autónoma de nó único, sem redundância; os dados são guardados na pasta de dados da aplicação e não é necessária uma base de dados externa. Não há interface web: as aplicações ligam-se com uma biblioteca cliente ZooKeeper. A autenticação não está ativada e o protocolo não é cifrado, pelo que qualquer pessoa que alcance a porta pode ler, escrever e apagar dados: use apenas numa LAN de confiança e nunca o exponha à internet. É uma aplicação Java (heap limitado a 512 MB). Primeira transferência de cerca de 122 MB."
+
+[cs-cz]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper je koordinační služba pro distribuované aplikace (konfigurace, pojmenování a synchronizace) v jediném kontejneru na vašem NAS TerraMaster, zabalená z oficiálního kontejnerového obrazu zookeeper z Docker Hub (Apache-2.0). Jde o samostatné jednouvzlové nasazení bez redundance; data jsou uložena ve složce dat aplikace a není potřeba externí databáze. Nemá webové rozhraní: aplikace se připojují pomocí klientské knihovny ZooKeeper. Ověřování není povoleno a protokol není šifrovaný, takže kdokoli, kdo se dostane na port, může data číst, zapisovat a mazat: používejte pouze v důvěryhodné síti LAN a nikdy jej nevystavujte internetu. Je to aplikace Java (halda omezena na 512 MB). První stažení asi 122 MB."
+
+[da-dk]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper er en koordineringstjeneste til distribuerede applikationer (konfiguration, navngivning og synkronisering) i en enkelt container på din TerraMaster NAS, pakket fra det officielle zookeeper Docker Hub-containerimage (Apache-2.0). Det er en selvstændig enkeltknude-udrulning uden redundans; data gemmes i appens datamappe, og der er ikke brug for en ekstern database. Der er ingen webgrænseflade: applikationer forbinder med et ZooKeeper-klientbibliotek. Godkendelse er ikke aktiveret, og protokollen er ukrypteret, så enhver, der kan nå porten, kan læse, skrive og slette data: brug det kun på et betroet LAN, og udsæt det aldrig for internettet. Det er en Java-applikation (heap begrænset til 512 MB). Første download ca. 122 MB."
+
+[nl-nl]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper is een coördinatiedienst voor gedistribueerde toepassingen (configuratie, naamgeving en synchronisatie) in één container op uw TerraMaster NAS, verpakt vanuit de officiële zookeeper Docker Hub-containerimage (Apache-2.0). Het is een zelfstandige implementatie met één knooppunt, zonder redundantie; gegevens worden opgeslagen in de gegevensmap van de app en er is geen externe database nodig. Er is geen webinterface: toepassingen verbinden met een ZooKeeper-clientbibliotheek. Authenticatie is niet ingeschakeld en het protocol is onversleuteld, dus iedereen die de poort kan bereiken, kan gegevens lezen, schrijven en verwijderen: gebruik het alleen op een vertrouwd LAN en stel het nooit bloot aan internet. Het is een Java-toepassing (heap beperkt tot 512 MB). Eerste download ongeveer 122 MB."
+
+[nb-no]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper er en koordineringstjeneste for distribuerte applikasjoner (konfigurasjon, navngiving og synkronisering) i én container på din TerraMaster NAS, pakket fra det offisielle zookeeper Docker Hub-containerbildet (Apache-2.0). Det er en frittstående enkeltknute-distribusjon uten redundans; data lagres i appens datamappe, og det trengs ingen ekstern database. Det finnes ikke noe webgrensesnitt: applikasjoner kobler til med et ZooKeeper-klientbibliotek. Autentisering er ikke aktivert, og protokollen er ukryptert, så alle som kan nå porten, kan lese, skrive og slette data: bruk det bare på et pålitelig LAN, og eksponer det aldri for internett. Det er en Java-applikasjon (heap begrenset til 512 MB). Første nedlasting ca. 122 MB."
+
+[sv-se]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper är en koordineringstjänst för distribuerade applikationer (konfiguration, namngivning och synkronisering) i en enda container på din TerraMaster NAS, paketerad från den officiella zookeeper Docker Hub-containerbilden (Apache-2.0). Det är en fristående enkelnodsdistribution utan redundans; data lagras i appens datamapp och ingen extern databas behövs. Det finns inget webbgränssnitt: applikationer ansluter med ett ZooKeeper-klientbibliotek. Autentisering är inte aktiverad och protokollet är okrypterat, så alla som kan nå porten kan läsa, skriva och radera data: använd det endast på ett betrott LAN och exponera det aldrig för internet. Det är en Java-applikation (heap begränsad till 512 MB). Första nedladdning ca 122 MB."
+
+[el-gr]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Το Apache ZooKeeper είναι μια υπηρεσία συντονισμού για κατανεμημένες εφαρμογές (διαμόρφωση, ονομασία και συγχρονισμός) σε ένα μόνο κοντέινερ στο TerraMaster NAS σας, συσκευασμένη από την επίσημη εικόνα κοντέινερ zookeeper του Docker Hub (Apache-2.0). Είναι μια αυτόνομη ανάπτυξη ενός κόμβου χωρίς πλεονασμό· τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων της εφαρμογής και δεν χρειάζεται εξωτερική βάση δεδομένων. Δεν υπάρχει διεπαφή ιστού: οι εφαρμογές συνδέονται με μια βιβλιοθήκη πελάτη ZooKeeper. Η ταυτοποίηση δεν είναι ενεργοποιημένη και το πρωτόκολλο δεν είναι κρυπτογραφημένο, οπότε όποιος μπορεί να φτάσει στη θύρα μπορεί να διαβάσει, να γράψει και να διαγράψει δεδομένα: χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε ποτέ στο διαδίκτυο. Είναι εφαρμογή Java (σωρός περιορισμένος στα 512 MB). Πρώτη λήψη περίπου 122 MB."
+
+[ro-ro]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper este un serviciu de coordonare pentru aplicații distribuite (configurare, denumire și sincronizare) într-un singur container pe NAS-ul dvs. TerraMaster, împachetat din imaginea oficială de container zookeeper de pe Docker Hub (Apache-2.0). Este o implementare autonomă cu un singur nod, fără redundanță; datele sunt stocate în folderul de date al aplicației și nu este necesară o bază de date externă. Nu există interfață web: aplicațiile se conectează cu o bibliotecă client ZooKeeper. Autentificarea nu este activată, iar protocolul nu este criptat, astfel încât oricine poate ajunge la port poate citi, scrie și șterge date: folosiți-l doar într-o rețea LAN de încredere și nu îl expuneți niciodată la internet. Este o aplicație Java (heap limitat la 512 MB). Prima descărcare de aproximativ 122 MB."
+
+[th-th]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper เป็นบริการประสานงานสำหรับแอปพลิเคชันแบบกระจาย (การกำหนดค่า การตั้งชื่อ และการซิงโครไนซ์) ในคอนเทนเนอร์เดียวบน TerraMaster NAS ของคุณ บรรจุจากอิมเมจคอนเทนเนอร์ zookeeper อย่างเป็นทางการบน Docker Hub (Apache-2.0) เป็นการติดตั้งโหนดเดียวแบบสแตนด์อโลนที่ไม่มีความซ้ำซ้อน ข้อมูลถูกเก็บไว้ในโฟลเดอร์ข้อมูลของแอป และไม่จำเป็นต้องใช้ฐานข้อมูลภายนอก ไม่มีอินเทอร์เฟซเว็บ: แอปพลิเคชันเชื่อมต่อด้วยไลบรารีไคลเอนต์ ZooKeeper การรับรองความถูกต้องไม่ได้เปิดใช้งานและโปรโตคอลไม่ได้เข้ารหัส ดังนั้นใครก็ตามที่เข้าถึงพอร์ตได้สามารถอ่าน เขียน และลบข้อมูลได้: ใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น และอย่าเปิดเผยสู่อินเทอร์เน็ต เป็นแอปพลิเคชัน Java (ฮีปจำกัดที่ 512 MB) ดาวน์โหลดครั้งแรกประมาณ 122 MB"
+
+[vi-vn]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper là dịch vụ điều phối cho các ứng dụng phân tán (cấu hình, đặt tên và đồng bộ hóa) trong một vùng chứa duy nhất trên NAS TerraMaster của bạn, được đóng gói từ hình ảnh vùng chứa zookeeper chính thức trên Docker Hub (Apache-2.0). Đây là triển khai một nút độc lập, không có dự phòng; dữ liệu được lưu trong thư mục dữ liệu của ứng dụng và không cần cơ sở dữ liệu bên ngoài. Không có giao diện web: các ứng dụng kết nối bằng thư viện máy khách ZooKeeper. Xác thực không được bật và giao thức không được mã hóa, vì vậy bất kỳ ai có thể truy cập cổng đều có thể đọc, ghi và xóa dữ liệu: chỉ sử dụng trong LAN đáng tin cậy và không bao giờ phơi bày ra internet. Đây là ứng dụng Java (heap giới hạn 512 MB). Tải xuống lần đầu khoảng 122 MB."
+
+[id-id]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper adalah layanan koordinasi untuk aplikasi terdistribusi (konfigurasi, penamaan, dan sinkronisasi) dalam satu kontainer di NAS TerraMaster Anda, dikemas dari citra kontainer zookeeper resmi di Docker Hub (Apache-2.0). Ini adalah penerapan satu node mandiri tanpa redundansi; data disimpan di folder data aplikasi dan tidak diperlukan basis data eksternal. Tidak ada antarmuka web: aplikasi terhubung dengan pustaka klien ZooKeeper. Autentikasi tidak diaktifkan dan protokol tidak terenkripsi, sehingga siapa pun yang dapat menjangkau port dapat membaca, menulis, dan menghapus data: gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet. Ini adalah aplikasi Java (heap dibatasi 512 MB). Unduhan pertama sekitar 122 MB."
+
+[ar-sa]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper هي خدمة تنسيق للتطبيقات الموزعة (الإعدادات والتسمية والمزامنة) في حاوية واحدة على جهاز TerraMaster NAS الخاص بك، مُجمَّعة من صورة حاوية zookeeper الرسمية على Docker Hub (Apache-2.0). هذا نشر مستقل بعقدة واحدة دون تكرار؛ تُحفظ البيانات في مجلد بيانات التطبيق ولا حاجة إلى قاعدة بيانات خارجية. لا توجد واجهة ويب: تتصل التطبيقات بمكتبة عميل ZooKeeper. المصادقة غير مفعّلة والبروتوكول غير مشفر، لذا يمكن لأي شخص يصل إلى المنفذ قراءة البيانات وكتابتها وحذفها: استخدمه فقط على شبكة محلية موثوقة ولا تعرضه أبدًا للإنترنت. إنه تطبيق Java (الكومة محدودة بـ 512 ميغابايت). التنزيل الأول حوالي 122 ميغابايت."
+
+[he-il]
+name = "Apache ZooKeeper"
+auth = "__PUBLISHER__"
+descript = "Apache ZooKeeper הוא שירות תיאום ליישומים מבוזרים (תצורה, שמות וסנכרון) במכל יחיד על ה-TerraMaster NAS שלכם, ארוז מתמונת המכל הרשמית zookeeper ב-Docker Hub (Apache-2.0). זוהי פריסה עצמאית של צומת יחיד ללא יתירות; הנתונים נשמרים בתיקיית הנתונים של היישום ואין צורך במסד נתונים חיצוני. אין ממשק אינטרנט: יישומים מתחברים באמצעות ספריית לקוח ZooKeeper. האימות אינו מופעל והפרוטוקול אינו מוצפן, כך שכל מי שיכול להגיע לפורט יכול לקרוא, לכתוב ולמחוק נתונים: השתמשו בו רק ברשת מקומית מהימנה ולעולם אל תחשפו אותו לאינטרנט. זהו יישום Java (הערימה מוגבלת ל-512 MB). הורדה ראשונה כ-122 MB."

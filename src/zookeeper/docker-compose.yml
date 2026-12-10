@@ -1,0 +1,81 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Apache ZooKeeper image (zookeeper on
+    # Docker Hub, the Docker Official Image),
+    # version-pinned to 3.10.0 for amd64 and arm64
+    # (verified from the registry index), not
+    # latest. A coordination service for distributed
+    # applications (configuration, naming and
+    # synchronization) in one container. This is a
+    # standalone single-node deployment: no
+    # redundancy and no external database is needed.
+    image: zookeeper:3.10.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # The TOS data folder holds ZooKeeper's
+      # snapshots (/data), transaction logs
+      # (/datalog) and server logs (/logs), the
+      # image's declared volumes. Mounting the TOS
+      # data folder keeps the data across restarts
+      # and upgrades; back it up with the rest of
+      # the NAS data. Empty folders are safe: the
+      # image entrypoint chowns them to the
+      # zookeeper user and first start initialises
+      # a fresh standalone node (verified live).
+      - /Volume1/DockerAppData/__APP_ID__/data/data:/data
+      - /Volume1/DockerAppData/__APP_ID__/data/datalog:/datalog
+      - /Volume1/DockerAppData/__APP_ID__/data/logs:/logs
+    # Client port only (2181 inside the container).
+    # There is no web interface: applications
+    # connect with a ZooKeeper client library. The
+    # quorum (2888), leader election (3888) and
+    # AdminServer (8080) ports the image exposes
+    # are not published, so this stays a standalone
+    # single-node deployment that cannot join an
+    # ensemble.
+    ports:
+      - "18194:2181"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # The image enables the AdminServer HTTP
+      # interface by default; it is not published
+      # here, so disable it outright instead of
+      # leaving an unauthenticated admin endpoint
+      # running inside the container (the
+      # entrypoint writes admin.enableServer from
+      # this variable; verified live).
+      - ZOO_ADMINSERVER_ENABLED=false
+      # ZooKeeper is a Java application. The image
+      # defaults the server heap to 1000 MB
+      # (zkEnv.sh), which is more than a standalone
+      # NAS node needs, so the heap is capped at
+      # 512 MB here. Total memory use is higher
+      # than the heap alone.
+      - ZK_SERVER_HEAP=512
+    # Authentication is not enabled and no
+    # credential is packaged: anyone who can reach
+    # the port can read, write and delete data.
+    # The protocol is unencrypted, so use it only
+    # on a trusted LAN and never expose it to the
+    # internet (see the .lang, disclosed in all 26
+    # languages).
+    healthcheck:
+      # TCP probe of the client port over bash
+      # /dev/tcp (bash is present in the image).
+      # The client port only accepts connections
+      # once the node is serving. Verified live:
+      # exit 0 against the running server, exit 1
+      # against a wrong port.
+      test: ["CMD-SHELL", "bash -c 'exec 3<>/dev/tcp/127.0.0.1/2181'"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18194
+    protocol: http

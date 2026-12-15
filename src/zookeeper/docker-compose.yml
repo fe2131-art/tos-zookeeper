@@ -14,17 +14,24 @@ services:
     image: zookeeper:3.10.0
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image entrypoint chowns
+    # the data folders to the zookeeper user and drops
+    # to it; made explicit here. The TOS installer
+    # chowns the data folders to this user. Boot check
+    # must confirm the entrypoint tolerates running
+    # unprivileged (chown step).
+    user: "zookeeper"
+    # The TOS data folder holds ZooKeeper's
+    # snapshots (/data), transaction logs
+    # (/datalog) and server logs (/logs), the
+    # image's declared volumes. Mounting the TOS
+    # data folder keeps the data across restarts
+    # and upgrades; back it up with the rest of
+    # the NAS data. Empty folders are safe: the
+    # image entrypoint chowns them to the
+    # zookeeper user and first start initialises
+    # a fresh standalone node (verified live).
     volumes:
-      # The TOS data folder holds ZooKeeper's
-      # snapshots (/data), transaction logs
-      # (/datalog) and server logs (/logs), the
-      # image's declared volumes. Mounting the TOS
-      # data folder keeps the data across restarts
-      # and upgrades; back it up with the rest of
-      # the NAS data. Empty folders are safe: the
-      # image entrypoint chowns them to the
-      # zookeeper user and first start initialises
-      # a fresh standalone node (verified live).
       - /Volume1/DockerAppData/__APP_ID__/data/data:/data
       - /Volume1/DockerAppData/__APP_ID__/data/datalog:/datalog
       - /Volume1/DockerAppData/__APP_ID__/data/logs:/logs
